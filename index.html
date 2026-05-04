@@ -20,9 +20,19 @@
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="#top">Brasa Prime</a>
-        <nav class="nav">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Abrir navegação"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primaryNav" class="nav">
           <a href="#diferenciais">Diferenciais</a>
           <a href="#linhas">Linhas</a>
+          <a href="#comparativo">Comparativo</a>
           <a href="#sobre">Sobre</a>
           <a href="#contato">Contato</a>
         </nav>
@@ -204,6 +214,70 @@
         </div>
       </section>
 
+      <section id="comparativo" class="section comparison">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Comparativo rápido</span>
+            <h2>Uma leitura simples para ajudar a escolher a linha certa.</h2>
+          </div>
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Modelo</th>
+                  <th>Perfil ideal</th>
+                  <th>Destaque</th>
+                  <th>Capacidade</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Ária 4B</td>
+                  <td>apartamentos e cozinhas compactas</td>
+                  <td>mesa de vidro com limpeza rápida</td>
+                  <td>62 L</td>
+                </tr>
+                <tr>
+                  <td>Atlas 5B</td>
+                  <td>famílias com preparo diário intenso</td>
+                  <td>tripla chama e grill superior</td>
+                  <td>90 L</td>
+                </tr>
+                <tr>
+                  <td>Orion Dual</td>
+                  <td>cozinhas gourmet com estética premium</td>
+                  <td>gás + indução em layout híbrido</td>
+                  <td>78 L</td>
+                </tr>
+                <tr>
+                  <td>Serra Pro</td>
+                  <td>operações de alto giro</td>
+                  <td>grades em ferro fundido reforçado</td>
+                  <td>88 L</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="journey-grid">
+            <article class="journey-card">
+              <span>01</span>
+              <h3>Descoberta</h3>
+              <p>Hero, diferenciais e prova visual reforçam confiança nos primeiros segundos.</p>
+            </article>
+            <article class="journey-card">
+              <span>02</span>
+              <h3>Comparação</h3>
+              <p>O visitante entende rapidamente qual linha conversa melhor com seu cenário.</p>
+            </article>
+            <article class="journey-card">
+              <span>03</span>
+              <h3>Contato</h3>
+              <p>A chamada final reduz atrito e deixa claro o próximo passo comercial.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section id="sobre" class="section about">
         <div class="container about-grid">
           <div>
@@ -228,6 +302,29 @@
               <li>Responsividade para desktop, tablet e mobile</li>
               <li>Blocos preparados para refinamento visual posterior</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Percepção de marca</span>
+            <h2>Sinais de confiança para a página parecer lançamento real, não rascunho.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card">
+              <p>“A navegação está clara, os modelos parecem distintos e a marca transmite consistência.”</p>
+              <strong>Equipe de varejo, cenário demonstrativo</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>“O visual quente com blocos comparativos ajuda a entender produto e posicionamento com rapidez.”</p>
+              <strong>Consultoria de UX, avaliação simulada</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>“A base parece pronta para virar catálogo expandido sem recomeçar do zero.”</p>
+              <strong>Operação digital, uso institucional fictício</strong>
+            </article>
           </div>
         </div>
       </section>
@@ -264,8 +361,16 @@
               Página conceito pronta para demonstração pública, evolução visual e
               publicação imediata em ambiente estático.
             </p>
+            <div class="contact-chips" aria-label="Canais de contato demonstrativos">
+              <span>Resposta comercial em até 24h</span>
+              <span>Catálogo institucional sob demanda</span>
+              <span>Suporte para expansão futura</span>
+            </div>
           </div>
-          <a class="button button-primary" href="mailto:contato@brasaprime.example">contato@brasaprime.example</a>
+          <div class="cta-actions">
+            <a class="button button-primary" href="mailto:contato@brasaprime.example">contato@brasaprime.example</a>
+            <a class="button button-secondary" href="#linhas">Revisar modelos</a>
+          </div>
         </div>
       </section>
     </main>
